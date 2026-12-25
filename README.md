@@ -10,7 +10,7 @@ A phone app for Android that brings calls, contacts, messages and notes together
 - **Contacts:** finds duplicates, looks for missing pictures, searches in any alphabet (*georgi* finds Георги).
 - **Messages:** sorts your SMS into people, codes, deliveries, banks and offers, and warns about links that pretend to be a courier or a bank. Your SMS app stays your main one.
 - **Recording and transcripts (optional):** records calls through the microphone and turns them into searchable text, on the phone itself. The other person is clear on speakerphone and faint on the earpiece.
-- **Unknown callers:** spam lists, your own rules, and the type, town and country of a number without going online.
+- **Unknown callers:** a warning for numbers on spam lists, for numbers that can't exist and for official advertising numbers, and you choose whether they ring or are blocked. The type, town and country of a number are shown without going online.
 - **Notes, reminders and statistics** for everybody you talk to, also for numbers you haven't saved.
 - **Languages:** English, Bulgarian, German, Spanish, French, Italian, Greek and Russian.
 

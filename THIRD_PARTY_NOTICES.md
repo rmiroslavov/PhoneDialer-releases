@@ -22,6 +22,8 @@ PhoneDialer contains or uses the work of these projects. Thank you! The same lis
 | [Okio](https://github.com/square/okio) | Square | Apache License 2.0 |
 | [Dagger and Hilt](https://dagger.dev) | The Dagger Authors | Apache License 2.0 |
 | [Accompanist, Guava, JSR 305, JSpecify and Inject](https://github.com/google/accompanist) | Google, the JSpecify Authors, the Eclipse Foundation and others | Apache License 2.0 |
+| [Register of assigned numbers in Bulgaria](https://data.egov.bg/data/view/7429040a-306f-43c1-89f7-e0ff4577e515) | Communications Regulation Commission | CC0 (public domain) |
+| [Consumer complaints data](https://opendata.fcc.gov/Consumer/CGB-Consumer-Complaints-Data/3xyp-aqkj) | Federal Communications Commission (USA) | Public domain (US government) |
 | [OpenBlockBG](https://github.com/thebalkanfella/openblockbg) | thebalkanfella and contributors | No license stated |
 
 ## What each is used for
@@ -44,6 +46,8 @@ PhoneDialer contains or uses the work of these projects. Thank you! The same lis
 - **Okio**: Reads files, as part of Coil and DataStore
 - **Dagger and Hilt**: Connects the parts of the app
 - **Accompanist, Guava, JSR 305, JSpecify and Inject**: Small helpers used by the libraries above
+- **Register of assigned numbers in Bulgaria**: Tells numbers that nobody has, and which company holds a landline number
+- **Consumer complaints data**: Numbers that people in the USA complained about. Not part of the app: phones with a US SIM card download them from the FCC
 - **OpenBlockBG**: Community list of spam numbers in Bulgaria. Not part of the app: each phone downloads it from the project's own page. Thank you!
 
 ## License texts
