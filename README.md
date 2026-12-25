@@ -4,8 +4,6 @@ A phone app for Android that brings calls, contacts, messages and notes together
 
 > **There is no public version yet.** The first one will appear under [Releases](../../releases). Only download PhoneDialer from this page.
 
-*На български: приложение за телефон, което събира обаждания, контакти, съобщения и бележки на едно място. Говори български и разпознава български номера, куриери и банки. Още няма публична версия; първата ще се появи в [Releases](../../releases).*
-
 ## What it does
 
 - **Calls:** full-screen pictures of callers, one line per person, calls from WhatsApp, Viber, Telegram and Signal in the same history, and a list of missed calls you still have to return.
@@ -18,7 +16,7 @@ A phone app for Android that brings calls, contacts, messages and notes together
 
 ## What you need
 
-Android 10 or newer on a phone with a 64-bit ARM processor. Turning Bulgarian speech into text needs a one-time download of 874 MB and a fairly recent phone.
+Android 10 or newer on a phone with a 64-bit ARM processor. For transcripts, Android's own speech recognition is used where it knows the language. Other languages, Bulgarian for example, need a one-time download of 874 MB and a fairly recent phone.
 
 It has been tested mostly on a Samsung Galaxy S24 Ultra. If something is wrong on your phone, please [tell us](../../issues/new/choose).
 
@@ -58,7 +56,11 @@ In many countries you have to tell the other person, or ask them, before you rec
 
 ## Feedback
 
-[Open an issue](../../issues/new/choose) for problems and ideas, in any language. Issues are public, so please don't post phone numbers, names or messages.
+In any language, whichever way you prefer:
+
+- **In the app:** Settings › Send feedback. It prepares a mail that you can read before you send it.
+- **By mail:** phonedialer.snore601@aleeas.com
+- **In public:** [open an issue](../../issues/new/choose). Everybody can read it, so please leave out phone numbers, names and messages.
 
 ## License
 
