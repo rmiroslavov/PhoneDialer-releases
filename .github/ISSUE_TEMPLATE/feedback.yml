@@ -1,0 +1,38 @@
+name: Feedback
+description: A problem, an idea or a wrong text. Any language is fine.
+title: "[PhoneDialer] "
+body:
+  - type: markdown
+    attributes:
+      value: "**This page is public.** Please leave out phone numbers, names and messages, also in screenshots."
+  - type: dropdown
+    id: type
+    attributes:
+      label: Type
+      options: ["BUG: something doesn't work", "IDEA", "TEXT: a wrong or odd text", "QUESTION", "PRAISE: something I like"]
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options: [CALLS, CONTACTS, MESSAGES, RECORDING, SPAM, MESSENGERS, LOOK, BACKUP, OTHER]
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, or what would you like?
+      description: For a problem, also what you did just before and what you expected.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Settings › About, for example 0.11.1
+  - type: input
+    id: phone
+    attributes:
+      label: Phone and Android version
+      placeholder: Samsung Galaxy S24, Android 16

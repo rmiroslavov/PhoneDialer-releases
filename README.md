@@ -1,0 +1,67 @@
+# PhoneDialer
+
+A phone app for Android that brings calls, contacts, messages and notes together. Free, without ads and without an account.
+
+> **There is no public version yet.** The first one will appear under [Releases](../../releases). Only download PhoneDialer from this page.
+
+*На български: приложение за телефон, което събира обаждания, контакти, съобщения и бележки на едно място. Говори български и разпознава български номера, куриери и банки. Още няма публична версия; първата ще се появи в [Releases](../../releases).*
+
+## What it does
+
+- **Calls:** full-screen pictures of callers, one line per person, calls from WhatsApp, Viber, Telegram and Signal in the same history, and a list of missed calls you still have to return.
+- **Contacts:** finds duplicates, looks for missing pictures, searches in any alphabet (*georgi* finds Георги).
+- **Messages:** sorts your SMS into people, codes, deliveries, banks and offers, and warns about links that pretend to be a courier or a bank. Your SMS app stays your main one.
+- **Recording and transcripts (optional):** records calls through the microphone and turns them into searchable text, on the phone itself. The other person is clear on speakerphone and faint on the earpiece.
+- **Unknown callers:** spam lists, your own rules, and the type, town and country of a number without going online.
+- **Notes, reminders and statistics** for everybody you talk to, also for numbers you haven't saved.
+- **Languages:** English, Bulgarian, German, Spanish, French, Italian, Greek and Russian.
+
+## What you need
+
+Android 10 or newer on a phone with a 64-bit ARM processor. Turning Bulgarian speech into text needs a one-time download of 874 MB and a fairly recent phone.
+
+It has been tested mostly on a Samsung Galaxy S24 Ultra. If something is wrong on your phone, please [tell us](../../issues/new/choose).
+
+## Installing
+
+1. Open the newest version under [Releases](../../releases) on your phone and download `PhoneDialer-….apk`.
+2. Open the file. Android asks whether your browser may install apps; allow it.
+3. Open PhoneDialer and follow the steps. You can switch back to your old phone app at any time, and your contacts and history stay in Android.
+
+Depending on your country and Android version, Android may show a warning or ask for more steps for apps from outside its store.
+
+### Is my file the real one?
+
+Every release has a file ending in `.sha256` with the checksum of the APK. The app is signed with a certificate that has this SHA-256 fingerprint:
+
+```
+34:D4:02:E5:E0:AA:83:9B:2F:96:11:C7:B0:D3:D0:F2:5A:FE:3A:75:AE:4D:A1:6C:CC:1D:CC:AA:BF:E6:09:3A
+```
+
+Android only installs an update signed with the same certificate.
+
+## Privacy
+
+Your calls, messages, notes and recordings stay on your phone. There are no ads, no analytics and no account, and nothing is sent to the developer unless you send feedback yourself.
+
+The app goes online only for:
+
+- **spam lists**, which it downloads. The numbers that call you are not sent;
+- **the speech model**, downloaded once from Hugging Face if you ask for it;
+- **the Telegram or web caller lookup**, if you set one up. These send the number being looked up.
+
+It asks for a lot of access because a phone app needs it: calls, contacts, SMS, microphone. Everything optional can be refused, and the app works without it.
+
+## Recording calls and the law
+
+In many countries you have to tell the other person, or ask them, before you record. Recording is off until you turn it on. You are responsible for following the law where you live.
+
+## Feedback
+
+[Open an issue](../../issues/new/choose) for problems and ideas, in any language. Issues are public, so please don't post phone numbers, names or messages.
+
+## License
+
+Free to use, not open source: see [LICENSE.md](LICENSE.md). PhoneDialer is built with open source projects, listed with their licenses in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+WhatsApp, Viber, Telegram, Signal, Messenger, Instagram, Google, Samsung and other names belong to their owners. PhoneDialer is not connected with or approved by them.
