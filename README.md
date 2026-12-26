@@ -2,7 +2,7 @@
 
 A phone app for Android that brings calls, contacts, messages and notes together. Free, without ads and without an account.
 
-> **There is no public version yet.** The first one will appear under [Releases](../../releases). Only download PhoneDialer from this page.
+> **The first version is a release candidate**, to find the last mistakes. You find it under [Releases](../../releases). Only download PhoneDialer from this page.
 
 PhoneDialer is free. If you like it, you can support it with a coffee: [ko-fi.com/rmiroslavov](https://ko-fi.com/rmiroslavov)
 
@@ -32,6 +32,7 @@ It has been tested mostly on a Samsung Galaxy S24 Ultra. If something is wrong o
 Android is careful with apps from outside its store:
 
 - It may show a warning, or ask for more steps, depending on your country and Android version.
+- **Google Play Protect** doesn't know PhoneDialer yet and may suggest a scan. Choose **Scan app**; Google then checks the file. The same can happen with an update.
 - On Android 13 and newer it can say **"Restricted setting"** when PhoneDialer asks to be the phone app, to read notifications or to use accessibility. Then open Android's Settings › Apps › PhoneDialer, tap **⋮** at the top right and choose **Allow restricted settings**. This is needed once.
 
 ## Updates
@@ -40,7 +41,7 @@ The app looks once a day for a new version on this page and tells you. You decid
 
 | Channel | For whom |
 |---|---|
-| **Stable** | everybody. Finished versions, under [Releases](../../releases/latest) |
+| **Stable** | everybody. Finished versions. The first one follows soon |
 | **Release candidates** | the curious. The same versions some days earlier, marked "Pre-release", to find the last mistakes |
 
 You can change the channel at any time. From a release candidate you move to the next stable version as soon as it is newer.

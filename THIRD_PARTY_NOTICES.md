@@ -48,7 +48,7 @@ PhoneDialer contains or uses the work of these projects. Thank you! The same lis
 - **Accompanist, Guava, JSR 305, JSpecify and Inject**: Small helpers used by the libraries above
 - **Register of assigned numbers in Bulgaria**: Tells numbers that nobody has, and which company holds a landline number
 - **Consumer complaints data**: Numbers that people in the USA complained about. Not part of the app: phones with a US SIM card download them from the FCC
-- **OpenBlockBG**: Community list of spam numbers in Bulgaria. Not part of the app: each phone downloads it from the project's own page. Thank you!
+- **OpenBlockBG**: Community list of spam numbers in Bulgaria. Not part of the app and off at first: a phone downloads it from the project's own page when its user switches it on. Thank you!
 
 ## License texts
 
