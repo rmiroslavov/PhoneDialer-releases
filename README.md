@@ -4,6 +4,8 @@ A phone app for Android that brings calls, contacts, messages and notes together
 
 > **There is no public version yet.** The first one will appear under [Releases](../../releases). Only download PhoneDialer from this page.
 
+PhoneDialer is free. If you like it, you can support it with a coffee: [ko-fi.com/rmiroslavov](https://ko-fi.com/rmiroslavov)
+
 ## What it does
 
 - **Calls:** full-screen pictures of callers, one line per person, calls from WhatsApp, Viber, Telegram and Signal in the same history, and a list of missed calls you still have to return.
@@ -11,6 +13,7 @@ A phone app for Android that brings calls, contacts, messages and notes together
 - **Messages:** sorts your SMS into people, codes, deliveries, banks and offers, and warns about links that pretend to be a courier or a bank. Your SMS app stays your main one.
 - **Recording and transcripts (optional):** records calls through the microphone and turns them into searchable text, on the phone itself. The other person is clear on speakerphone and faint on the earpiece.
 - **Unknown callers:** a warning for numbers on spam lists, for numbers that can't exist and for official advertising numbers, and you choose whether they ring or are blocked. The type, town and country of a number are shown without going online.
+- **Before you call:** asks when a number can't exist or a digit seems to be missing, and repairs numbers written like +44 (0)20….
 - **Notes, reminders and statistics** for everybody you talk to, also for numbers you haven't saved.
 - **Languages:** English, Bulgarian, German, Spanish, French, Italian, Greek and Russian.
 
@@ -26,7 +29,21 @@ It has been tested mostly on a Samsung Galaxy S24 Ultra. If something is wrong o
 2. Open the file. Android asks whether your browser may install apps; allow it.
 3. Open PhoneDialer and follow the steps. You can switch back to your old phone app at any time, and your contacts and history stay in Android.
 
-Depending on your country and Android version, Android may show a warning or ask for more steps for apps from outside its store.
+Android is careful with apps from outside its store:
+
+- It may show a warning, or ask for more steps, depending on your country and Android version.
+- On Android 13 and newer it can say **"Restricted setting"** when PhoneDialer asks to be the phone app, to read notifications or to use accessibility. Then open Android's Settings › Apps › PhoneDialer, tap **⋮** at the top right and choose **Allow restricted settings**. This is needed once.
+
+## Updates
+
+The app looks once a day for a new version on this page and tells you. You decide when to install it, under **Settings › Updates**; the first time Android asks you to allow it. Your data stays, and nothing is ever installed by itself or during a call. You can choose between:
+
+| Channel | For whom |
+|---|---|
+| **Stable** | everybody. Finished versions, under [Releases](../../releases/latest) |
+| **Release candidates** | the curious. The same versions some days earlier, marked "Pre-release", to find the last mistakes |
+
+You can change the channel at any time. From a release candidate you move to the next stable version as soon as it is newer.
 
 ### Is my file the real one?
 
@@ -45,6 +62,7 @@ Your calls, messages, notes and recordings stay on your phone. There are no ads,
 The app goes online only for:
 
 - **spam lists**, which it downloads. The numbers that call you are not sent;
+- **updates**: once a day it asks this page for the newest version. Nothing about you is sent, and you can turn it off;
 - **the speech model**, downloaded once from Hugging Face if you ask for it;
 - **the Telegram or web caller lookup**, if you set one up. These send the number being looked up.
 
