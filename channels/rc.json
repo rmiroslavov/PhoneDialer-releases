@@ -1,0 +1,28 @@
+{
+ "version": "0.14.0-rc.1",
+ "build": 56,
+ "url": "https://github.com/rmiroslavov/PhoneDialer-releases/releases/download/v0.14.0-rc.1/PhoneDialer-0.14.0-rc.1.apk",
+ "sha256": "1a72f582aa3383ce514e1e502243197fe8d17205d2de607134b0fee805df8c98",
+ "size": 61921647,
+ "certificate": "34d402e5e0aa839b2f9611c7b0d3d0f25afe3a75ae4da16ccc1dccaabfe6093a",
+ "minSdk": 29,
+ "date": "2026-12-26",
+ "notes": {
+  "en": [
+   "Updates: the app finds new versions on its GitHub page and installs them when you want. Choose between stable versions and release candidates",
+   "Before a call the app checks the number and asks when it can't exist, a digit seems to be missing or the country code lacks its +",
+   "You can support PhoneDialer with a coffee on Ko-fi",
+   "Fixed: numbers written with both the country code and a 0, such as +359 (0)56…, could not be reached from links and contacts",
+   "Fixed: tapping a number in another app while the keypad was open kept the old number on it",
+   "Fixed: when a second call came right after another, a pop-up covered the caller's name on the call screen"
+  ],
+  "bg": [
+   "Обновления: приложението намира новите версии на страницата си в GitHub и ги инсталира, когато пожелаете. Изберете между стабилни версии и кандидат-версии",
+   "Преди обаждане приложението проверява номера и пита, ако не може да съществува, липсва цифра или няма + пред кода на страната",
+   "Можете да подкрепите PhoneDialer с едно кафе в Ko-fi",
+   "Поправено: номера, записани и с кода на страната, и с 0, например +359 (0)56…, не можеха да се наберат от връзки и контакти",
+   "Поправено: при докосване на номер в друго приложение, докато клавиатурата е отворена, в нея оставаше старият номер",
+   "Поправено: при второ обаждане веднага след друго изскачащо известие закриваше името на екрана за обаждане"
+  ]
+ }
+}
