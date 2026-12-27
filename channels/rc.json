@@ -1,8 +1,8 @@
 {
- "version": "0.16.0-rc.1",
+ "version": "0.16.0",
  "build": 59,
- "url": "https://github.com/rmiroslavov/PhoneDialer-releases/releases/download/v0.16.0-rc.1/PhoneDialer-0.16.0-rc.1.apk",
- "sha256": "09a9e2958369aa3f7300fcc2563725475f1812c0abf194eb6986968cc1c275b8",
+ "url": "https://github.com/rmiroslavov/PhoneDialer-releases/releases/download/v0.16.0/PhoneDialer-0.16.0.apk",
+ "sha256": "d4094ca6bad874856d5d7025edb37435ae4314d3e656e9818d18ced5f3a5fb46",
  "size": 61970799,
  "certificate": "34d402e5e0aa839b2f9611c7b0d3d0f25afe3a75ae4da16ccc1dccaabfe6093a",
  "minSdk": 29,

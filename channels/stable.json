@@ -1,0 +1,64 @@
+{
+ "version": "0.16.0",
+ "build": 59,
+ "url": "https://github.com/rmiroslavov/PhoneDialer-releases/releases/download/v0.16.0/PhoneDialer-0.16.0.apk",
+ "sha256": "d4094ca6bad874856d5d7025edb37435ae4314d3e656e9818d18ced5f3a5fb46",
+ "size": 61970799,
+ "certificate": "34d402e5e0aa839b2f9611c7b0d3d0f25afe3a75ae4da16ccc1dccaabfe6093a",
+ "minSdk": 29,
+ "date": "2026-12-27",
+ "notes": {
+  "en": [
+   "\"What's new\" has a page of its own with the notes of every version, also without internet. Settings › What's new",
+   "Before an update you see what every version you skipped has brought, not only the last one",
+   "Now and then a small card above your calls asks for a coffee: after two weeks at the earliest, then at most every three months. One tap ends it for good"
+  ],
+  "bg": [
+   "„Какво ново“ има собствена страница с бележките за всяка версия, достъпна и без интернет. Настройки › Какво ново",
+   "Преди обновяване виждате какво е донесла всяка пропусната версия, а не само последната",
+   "От време на време малка карта над обажданията ви кани да почерпите кафе: най-рано след две седмици, после най-много веднъж на три месеца. Спира се завинаги с едно докосване"
+  ]
+ },
+ "history": [
+  {
+   "version": "0.15.0",
+   "date": "2026-12-26",
+   "notes": {
+    "en": [
+     "Emergency mode: when you call 112 or another emergency number, a screen shows your location, a text to read out or have spoken in the language of the country, and your medical information",
+     "If you switch it on, your emergency contacts get a message with your location, with 15 seconds to cancel it",
+     "A warning when location is off, and a practice mode that calls nobody and sends nothing. Settings › Medical ID & emergency",
+     "Fixed: adding an emergency contact closed the app"
+    ],
+    "bg": [
+     "Спешен режим: когато се обадите на 112 или друг спешен номер, екран показва местоположението ви, текст за четене или изговаряне на езика на държавата и медицинските ви данни",
+     "Ако го включите, контактите ви за спешен случай получават съобщение с местоположението ви, като имате 15 секунди да го спрете",
+     "Предупреждение, когато местоположението е изключено, и тренировка, при която не се звъни и нищо не се изпраща. Настройки › Медицински данни и спешни случаи",
+     "Поправено: при добавяне на контакт за спешен случай приложението се затваряше"
+    ]
+   }
+  },
+  {
+   "version": "0.14.0",
+   "date": "2026-12-26",
+   "notes": {
+    "en": [
+     "Updates: the app finds new versions on its GitHub page and installs them when you want. Choose between stable versions and release candidates",
+     "Before a call the app checks the number and asks when it can't exist, a digit seems to be missing or the country code lacks its +",
+     "You can support PhoneDialer with a coffee on Ko-fi",
+     "Fixed: numbers written with both the country code and a 0, such as +359 (0)56…, could not be reached from links and contacts",
+     "Fixed: tapping a number in another app while the keypad was open kept the old number on it",
+     "Fixed: when a second call came right after another, a pop-up covered the caller's name on the call screen"
+    ],
+    "bg": [
+     "Обновления: приложението намира новите версии на страницата си в GitHub и ги инсталира, когато пожелаете. Изберете между стабилни версии и кандидат-версии",
+     "Преди обаждане приложението проверява номера и пита, ако не може да съществува, липсва цифра или няма + пред кода на страната",
+     "Можете да подкрепите PhoneDialer с едно кафе в Ko-fi",
+     "Поправено: номера, записани и с кода на страната, и с 0, например +359 (0)56…, не можеха да се наберат от връзки и контакти",
+     "Поправено: при докосване на номер в друго приложение, докато клавиатурата е отворена, в нея оставаше старият номер",
+     "Поправено: при второ обаждане веднага след друго изскачащо известие закриваше името на екрана за обаждане"
+    ]
+   }
+  }
+ ]
+}
