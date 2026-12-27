@@ -2,9 +2,9 @@
 
 A phone app for Android that brings calls, contacts, messages and notes together. Free, without ads and without an account.
 
-> **The first version is a release candidate**, to find the last mistakes. You find it under [Releases](../../releases). Only download PhoneDialer from this page.
+> **[Download the newest version](../../releases/latest)**. Only download PhoneDialer from this page.
 
-PhoneDialer is free. If you like it, you can support it with a coffee: [ko-fi.com/rmiroslavov](https://ko-fi.com/rmiroslavov)
+PhoneDialer is free. If you like it, you can support it with a coffee: [ko-fi.com/rmiroslavov](https://ko-fi.com/rmiroslavov). The app itself asks for one at most every three months, on a small card in your call list, and never again if you tap "Don't ask again".
 
 ## What it does
 
@@ -26,7 +26,7 @@ It has been tested mostly on a Samsung Galaxy S24 Ultra. If something is wrong o
 
 ## Installing
 
-1. Open the newest version under [Releases](../../releases) on your phone and download `PhoneDialer-….apk`.
+1. Open the [newest version](../../releases/latest) on your phone and download `PhoneDialer-….apk`.
 2. Open the file. Android asks whether your browser may install apps; allow it.
 3. Open PhoneDialer and follow the steps. You can switch back to your old phone app at any time, and your contacts and history stay in Android.
 
@@ -38,11 +38,11 @@ Android is careful with apps from outside its store:
 
 ## Updates
 
-The app looks once a day for a new version on this page and tells you. You decide when to install it, under **Settings › Updates**; the first time Android asks you to allow it. Your data stays, and nothing is ever installed by itself or during a call. You can choose between:
+The app looks once a day for a new version on this page and tells you. You decide when to install it, under **Settings › Updates**, after reading what is new; the first time Android asks you to allow it. Your data stays, and nothing is ever installed by itself or during a call. You can choose between:
 
 | Channel | For whom |
 |---|---|
-| **Stable** | everybody. Finished versions. The first one follows soon |
+| **Stable** | everybody. Finished versions |
 | **Release candidates** | the curious. The same versions some days earlier, marked "Pre-release", to find the last mistakes |
 
 You can change the channel at any time. From a release candidate you move to the next stable version as soon as it is newer.
