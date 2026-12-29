@@ -1,9 +1,9 @@
 {
- "version": "0.17.0-rc.1",
- "build": 62,
- "url": "https://github.com/rmiroslavov/PhoneDialer-releases/releases/download/v0.17.0-rc.1/PhoneDialer-0.17.0-rc.1.apk",
- "sha256": "5d89989e15f1f2d41d0e2ab0f4f74057bdf443b822a0625675b5bdd16e8536ac",
- "size": 62024047,
+ "version": "0.17.0-rc.2",
+ "build": 63,
+ "url": "https://github.com/rmiroslavov/PhoneDialer-releases/releases/download/v0.17.0-rc.2/PhoneDialer-0.17.0-rc.2.apk",
+ "sha256": "c8cd0b20bba2122f9b248d03d17d040b33978476d95de8b4ffaf7d78f0fbb1f7",
+ "size": 62028143,
  "certificate": "34d402e5e0aa839b2f9611c7b0d3d0f25afe3a75ae4da16ccc1dccaabfe6093a",
  "minSdk": 29,
  "date": "2026-12-29",
@@ -14,7 +14,8 @@
    "Before you save, you see which calls in your history the rule would have stopped. Contacts and numbers you have called and talked to always ring",
    "Each of these rules can block, silence or only warn",
    "Fixed: callers you had blocked with a rule or reported as spam got through when they called twice within three minutes",
-   "Fixed: rules for numbers written with a 0 in front, such as 02 423, did nothing when the network sent the country code"
+   "Fixed: rules for numbers written with a 0 in front, such as 02 423, did nothing when the network sent the country code",
+   "Fixed: a call in Messenger could appear as \"Private number\". Now it shows who called, or at least the app, and you can choose the person yourself: hold the call"
   ],
   "bg": [
    "Блокиране на много номера наведнъж: задръжте обаждане и изберете „Блокирай подобни номера“ – за фирми, които звънят от номера, различни само в края",
@@ -22,7 +23,8 @@
    "Преди да запазите, виждате кои обаждания от историята Ви щеше да спре правилото. Контактите и номерата, на които сте звънили и сте говорили, винаги звънят",
    "Всяко такова правило може да блокира, да заглуши или само да предупреди",
    "Поправено: номера, блокирани с правило или докладвани като спам, минаваха, ако звъннат два пъти за три минути",
-   "Поправено: правила за номера с 0 отпред, например 02 423, не действаха, когато мрежата изпраща кода на държавата"
+   "Поправено: правила за номера с 0 отпред, например 02 423, не действаха, когато мрежата изпраща кода на държавата",
+   "Поправено: обаждане в Messenger можеше да се покаже като „Скрит номер“. Сега се вижда кой е звънял или поне приложението, а можете и сами да изберете човека: задръжте обаждането"
   ]
  },
  "history": [
