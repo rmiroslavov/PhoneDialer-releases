@@ -1,25 +1,47 @@
 {
- "version": "0.16.0",
- "build": 59,
- "url": "https://github.com/rmiroslavov/PhoneDialer-releases/releases/download/v0.16.0/PhoneDialer-0.16.0.apk",
- "sha256": "d4094ca6bad874856d5d7025edb37435ae4314d3e656e9818d18ced5f3a5fb46",
- "size": 61970799,
+ "version": "0.17.0-rc.1",
+ "build": 62,
+ "url": "https://github.com/rmiroslavov/PhoneDialer-releases/releases/download/v0.17.0-rc.1/PhoneDialer-0.17.0-rc.1.apk",
+ "sha256": "5d89989e15f1f2d41d0e2ab0f4f74057bdf443b822a0625675b5bdd16e8536ac",
+ "size": 62024047,
  "certificate": "34d402e5e0aa839b2f9611c7b0d3d0f25afe3a75ae4da16ccc1dccaabfe6093a",
  "minSdk": 29,
- "date": "2026-12-27",
+ "date": "2026-12-29",
  "notes": {
   "en": [
-   "\"What's new\" has a page of its own with the notes of every version, also without internet. Settings › What's new",
-   "Before an update you see what every version you skipped has brought, not only the last one",
-   "Now and then a small card above your calls asks for a coffee: after two weeks at the earliest, then at most every three months. One tap ends it for good"
+   "Block many numbers at once: hold a call and choose \"Block similar numbers\", for companies that call from numbers that differ only at the end",
+   "In Bulgaria all landline numbers of a company can be blocked together",
+   "Before you save, you see which calls in your history the rule would have stopped. Contacts and numbers you have called and talked to always ring",
+   "Each of these rules can block, silence or only warn",
+   "Fixed: callers you had blocked with a rule or reported as spam got through when they called twice within three minutes",
+   "Fixed: rules for numbers written with a 0 in front, such as 02 423, did nothing when the network sent the country code"
   ],
   "bg": [
-   "„Какво ново“ има собствена страница с бележките за всяка версия, достъпна и без интернет. Настройки › Какво ново",
-   "Преди обновяване виждате какво е донесла всяка пропусната версия, а не само последната",
-   "От време на време малка карта над обажданията ви кани да почерпите кафе: най-рано след две седмици, после най-много веднъж на три месеца. Спира се завинаги с едно докосване"
+   "Блокиране на много номера наведнъж: задръжте обаждане и изберете „Блокирай подобни номера“ – за фирми, които звънят от номера, различни само в края",
+   "В България могат да се блокират наведнъж всички стационарни номера на една компания",
+   "Преди да запазите, виждате кои обаждания от историята Ви щеше да спре правилото. Контактите и номерата, на които сте звънили и сте говорили, винаги звънят",
+   "Всяко такова правило може да блокира, да заглуши или само да предупреди",
+   "Поправено: номера, блокирани с правило или докладвани като спам, минаваха, ако звъннат два пъти за три минути",
+   "Поправено: правила за номера с 0 отпред, например 02 423, не действаха, когато мрежата изпраща кода на държавата"
   ]
  },
  "history": [
+  {
+   "version": "0.16.0",
+   "date": "2026-12-27",
+   "notes": {
+    "en": [
+     "\"What's new\" has a page of its own with the notes of every version, also without internet. Settings › What's new",
+     "Before an update you see what every version you skipped has brought, not only the last one",
+     "Now and then a small card above your calls asks for a coffee: after two weeks at the earliest, then at most every three months. One tap ends it for good"
+    ],
+    "bg": [
+     "„Какво ново“ има собствена страница с бележките за всяка версия, достъпна и без интернет. Настройки › Какво ново",
+     "Преди обновяване виждате какво е донесла всяка пропусната версия, а не само последната",
+     "От време на време малка карта над обажданията ви кани да почерпите кафе: най-рано след две седмици, после най-много веднъж на три месеца. Спира се завинаги с едно докосване"
+    ]
+   }
+  },
   {
    "version": "0.15.0",
    "date": "2026-12-26",
