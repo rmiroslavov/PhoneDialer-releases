@@ -1,12 +1,12 @@
 {
- "version": "0.17.0-rc.2",
- "build": 63,
- "url": "https://github.com/rmiroslavov/PhoneDialer-releases/releases/download/v0.17.0-rc.2/PhoneDialer-0.17.0-rc.2.apk",
- "sha256": "c8cd0b20bba2122f9b248d03d17d040b33978476d95de8b4ffaf7d78f0fbb1f7",
- "size": 62028143,
+ "version": "0.17.0-rc.3",
+ "build": 64,
+ "url": "https://github.com/rmiroslavov/PhoneDialer-releases/releases/download/v0.17.0-rc.3/PhoneDialer-0.17.0-rc.3.apk",
+ "sha256": "a93aaf1b3700526bf2c5be04a91195ff14d6ac2ae2616d2abe5de54815f25c4d",
+ "size": 62093679,
  "certificate": "34d402e5e0aa839b2f9611c7b0d3d0f25afe3a75ae4da16ccc1dccaabfe6093a",
  "minSdk": 29,
- "date": "2026-12-29",
+ "date": "2026-12-31",
  "notes": {
   "en": [
    "Block many numbers at once: hold a call and choose \"Block similar numbers\", for companies that call from numbers that differ only at the end",
@@ -15,7 +15,11 @@
    "Each of these rules can block, silence or only warn",
    "Fixed: callers you had blocked with a rule or reported as spam got through when they called twice within three minutes",
    "Fixed: rules for numbers written with a 0 in front, such as 02 423, did nothing when the network sent the country code",
-   "Fixed: a call in Messenger could appear as \"Private number\". Now it shows who called, or at least the app, and you can choose the person yourself: hold the call"
+   "Fixed: a call in Messenger could appear as \"Private number\". Now it shows who called, or at least the app, and you can choose the person yourself: hold the call",
+   "Setup check: the app looks at what Android has to allow, tells you when something is off, and shows the way step by step, also when Android blocks it. Settings › Setup check",
+   "If you choose who a name in Messenger is, later calls under this name go to the same person",
+   "Fixed: transcripts of calls with short numbers such as 123 were often written in English although nobody spoke it",
+   "Fixed: large parts of calls on loudspeaker could be missing from the transcript"
   ],
   "bg": [
    "Блокиране на много номера наведнъж: задръжте обаждане и изберете „Блокирай подобни номера“ – за фирми, които звънят от номера, различни само в края",
@@ -24,7 +28,11 @@
    "Всяко такова правило може да блокира, да заглуши или само да предупреди",
    "Поправено: номера, блокирани с правило или докладвани като спам, минаваха, ако звъннат два пъти за три минути",
    "Поправено: правила за номера с 0 отпред, например 02 423, не действаха, когато мрежата изпраща кода на държавата",
-   "Поправено: обаждане в Messenger можеше да се покаже като „Скрит номер“. Сега се вижда кой е звънял или поне приложението, а можете и сами да изберете човека: задръжте обаждането"
+   "Поправено: обаждане в Messenger можеше да се покаже като „Скрит номер“. Сега се вижда кой е звънял или поне приложението, а можете и сами да изберете човека: задръжте обаждането",
+   "Проверка на настройките: приложението проверява какво трябва да разреши Android, казва ви, когато нещо е изключено, и показва пътя стъпка по стъпка, също и когато Android го блокира. Настройки › Проверка на настройките",
+   "Ако изберете кой стои зад дадено име в Messenger, следващите обаждания под това име отиват при същия човек",
+   "Поправено: текстовете на разговори с кратки номера като 123 често бяха на английски, въпреки че никой не го е говорил",
+   "Поправено: в текста на разговори на високоговорител можеше да липсват големи части"
   ]
  },
  "history": [
