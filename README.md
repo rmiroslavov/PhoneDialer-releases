@@ -28,13 +28,26 @@ It has been tested mostly on a Samsung Galaxy S24 Ultra. If something is wrong o
 
 1. Open the [newest version](../../releases/latest) on your phone and download `PhoneDialer-….apk`.
 2. Open the file. Android asks whether your browser may install apps; allow it.
-3. Open PhoneDialer and follow the steps. You can switch back to your old phone app at any time, and your contacts and history stay in Android.
+3. Open PhoneDialer and follow the steps. The app checks what Android has to allow, says what each thing is good for, and shows you where to switch it on. You find the same list later under **Settings › Setup check**.
 
-Android is careful with apps from outside its store:
+You can switch back to your old phone app at any time, and your contacts and history stay in Android.
 
-- It may show a warning, or ask for more steps, depending on your country and Android version.
-- **Google Play Protect** doesn't know PhoneDialer yet and may suggest a scan. Choose **Scan app**; Google then checks the file. The same can happen with an update.
-- On Android 13 and newer it can say **"Restricted setting"** when PhoneDialer asks to be the phone app, to read notifications or to use accessibility. Then open Android's Settings › Apps › PhoneDialer, tap **⋮** at the top right and choose **Allow restricted settings**. This is needed once.
+### If Android stops you
+
+Android is careful with apps that don't come from its store, and most careful with apps that read messages or notifications. A phone app like this one does both, so you may meet one of these:
+
+| What Android says | What to do |
+|---|---|
+| **"Scan app"** or that Google doesn't know the app | Choose **Scan app**. Google checks the file, and the installation goes on. |
+| **"App blocked to protect your device"** (Google Play Protect) | In some countries Google blocks such apps when they come from a browser, a messenger or a file manager, and offers no way around it on that screen. See below. |
+| **"Restricted setting"**, or that the app was denied access | Open Android's Settings › Apps › PhoneDialer, tap **⋮** at the top right and choose **Allow restricted settings**. Then try again in PhoneDialer. You need this once. The entry only appears after Android has blocked something. |
+
+**When Google Play Protect blocks the installation** you have two ways:
+
+- **With a computer (Play Protect stays on):** switch on *USB debugging* in the phone's developer options, connect the phone and run `adb install PhoneDialer-….apk`. `adb` is part of Google's [platform tools](https://developer.android.com/tools/releases/platform-tools). Switch USB debugging off again afterwards.
+- **Without a computer:** open the Play Store, tap your picture › **Play Protect** › ⚙, switch off **Scan apps with Play Protect**, install PhoneDialer, and **switch it on again right away**. Your phone is less protected in the meantime, so install nothing else, and only do this with the file from this page. You can [check the file](#is-my-file-the-real-one) first.
+
+If you are not comfortable with either, please don't install the app. The warning is there for good reasons, and you can't see from the outside that this app is harmless.
 
 ## Updates
 
