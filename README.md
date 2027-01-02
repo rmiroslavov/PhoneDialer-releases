@@ -42,7 +42,7 @@ Android is careful with apps that don't come from its store, and most careful wi
 | **"App blocked to protect your device"** (Google Play Protect) | In some countries Google blocks such apps when they come from a browser, a messenger or a file manager, and offers no way around it on that screen. See below. |
 | **"Restricted setting"**, or that the app was denied access | Open Android's Settings › Apps › PhoneDialer, tap **⋮** at the top right and choose **Allow restricted settings**. Then try again in PhoneDialer. You need this once. The entry only appears after Android has blocked something. |
 
-**When Google Play Protect blocks the installation** you have two ways:
+**When Google Play Protect blocks the installation, or an update inside the app,** you have two ways:
 
 - **With a computer (Play Protect stays on):** switch on *USB debugging* in the phone's developer options, connect the phone and run `adb install PhoneDialer-….apk`. `adb` is part of Google's [platform tools](https://developer.android.com/tools/releases/platform-tools). Switch USB debugging off again afterwards.
 - **Without a computer:** open the Play Store, tap your picture › **Play Protect** › ⚙, switch off **Scan apps with Play Protect**, install PhoneDialer, and **switch it on again right away**. Your phone is less protected in the meantime, so install nothing else, and only do this with the file from this page. You can [check the file](#is-my-file-the-real-one) first.

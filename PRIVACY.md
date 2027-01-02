@@ -12,6 +12,7 @@ PhoneDialer is made by one person. Contact: phonedialer.snore601@aleeas.com
 |---|---|---|
 | Call history and phone state | showing and placing calls, statistics, missed calls to return | No |
 | Contacts | names, pictures, search, finding duplicates, and the changes you make to a contact | Not by the app. Contacts that you keep in an account, for example with Google, are synced by Android |
+| Keys you press in the voice menu of a number you call | offering them in your next call there. Rows of digits such as a PIN or a card number are left out. You can turn it off, which deletes them | No |
 | SMS (only if you allow it) | the Messages tab: sorting, search, warnings about suspicious links | No |
 | Sending SMS (only if you turn it on) | messages to your emergency contacts, a reply while you talk in a messenger, and texts you write yourself | Only to the people they are for |
 | Notifications of messaging apps (only if you allow it) | calls in WhatsApp, Viber, Telegram, Signal or Messenger join your history, and unknown numbers get a name. Notifications of other apps are ignored, and the text of messages isn't stored | No |
